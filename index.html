@@ -1011,15 +1011,57 @@ main.page { padding-top: 52px; }
   .contact-detail-row { gap: 16px; }
   .cd-value { text-align: right; }
 }
+
+/* ─── READABILITY: bigger logo, nav and text ─── */
+nav { height: 84px; }
+.nav-logo-box { padding: 0 36px; }
+.nav-links-box a { font-size: 0.82rem; letter-spacing: 0.12em; color: #d6cec2; padding: 0 26px; }
+.nav-links-box a.on { color: var(--ochre-light); }
+.nav-links-box a.cta { font-size: 0.82rem; font-weight: 700; padding: 0 34px; }
+.hero, main.page { padding-top: 84px; }
+[id] { scroll-margin-top: 84px; }
+.section-mono-label, .hero-eyebrow { font-size: 0.8rem; color: var(--ink-mid); }
+.process .section-mono-label, .contact-left .section-mono-label { color: #a89f93; }
+.hero-desc { font-size: 1.05rem; max-width: 440px; }
+.btn-sharp { font-size: 0.8rem; padding: 12px 26px; }
+.ticker-item { font-size: 0.75rem; }
+.services-header-right p, .process-top-right p { font-size: 1.1rem; }
+.service-item h3 { font-size: 2rem; }
+.service-item p, .process-step p, .about-body, .expertise-table td, .vm-row, .plist li { font-size: 1.02rem; }
+.process-step h4 { font-size: 0.85rem; }
+.big-num-label, .expertise-table th { font-size: 0.78rem; }
+.expertise-tag { font-size: 0.7rem; padding: 4px 10px; }
+.vm-row b, .cd-label, .field-group label, .form-note, .btn-submit, .footer-col h5, .footer-brand-sub, .service-item a.more, .tag-dev { font-size: 0.75rem; }
+.product-lead { font-size: 1.25rem; }
+.fig figcaption, .cap { font-size: 0.72rem; }
+.why-list li { font-size: 1.05rem; color: #c9c1b5; }
+.cd-value, .field-group input, .field-group textarea { font-size: 1.05rem; }
+.footer-brand-desc, .footer-col ul a { font-size: 0.95rem; }
+.footer-bottom span { font-size: 0.7rem; color: #777; }
+.industries-header p { font-size: 1.02rem !important; }
+@media (max-width: 960px) {
+  nav { height: auto; flex-wrap: wrap; }
+  .nav-logo-box { height: 68px; border-right: none; padding: 0 20px; }
+  .nav-links-box { flex-basis: 100%; height: 46px; border-top: 1px solid #333; overflow: visible; }
+  nav .nav-links-box a, nav .nav-links-box a:not(.cta) { display: flex; flex: 1 1 auto; justify-content: center; padding: 0 6px; font-size: 0.75rem; letter-spacing: 0.06em; }
+  nav .nav-links-box a:last-child { border-right: none; }
+  .nav-links-box a.cta { margin-left: 0; padding: 0 8px; }
+  .hero, main.page { padding-top: 115px; }
+  [id] { scroll-margin-top: 115px; }
+}
+@media (max-width: 600px) {
+  .logo-svg { width: 230px; height: 55px; }
+  nav .nav-links-box a, nav .nav-links-box a:not(.cta), .nav-links-box a.cta { font-size: 0.68rem; letter-spacing: 0.02em; padding: 0 2px; }
+}
 </style>
 </head>
 <body>
 <nav>
-<div class="nav-logo-box"><a href="#home" aria-label="Geomatik AI home"><svg width="130" height="30" viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<div class="nav-logo-box"><a href="#home" aria-label="Geomatik AI home"><svg class="logo-svg" width="290" height="70" viewBox="0 0 540 130" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <path d="M20,100 L60,45 L100,72 L140,28 L180,100" fill="none" stroke="#4A90E2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M34,100 L34,82 L52,82 M118,72 L118,54 L136,54" stroke="#6fb3f7" stroke-width="2.5" fill="none" stroke-linecap="round"/>
 <circle cx="60" cy="45" r="3" fill="#b87c2a"/><circle cx="140" cy="28" r="3" fill="#4A90E2"/>
-<text x="200" y="76" font-family="Bebas Neue, sans-serif" font-size="42" fill="#f2ede6" letter-spacing="3">GEOMATIK AI</text></svg></a></div>
+<text x="200" y="76" font-family="Bebas Neue, sans-serif" font-size="60" fill="#f2ede6" letter-spacing="4">GEOMATIK AI</text></svg></a></div>
 <div class="nav-links-box">
 <a href="#about" class="">About</a>
 <a href="#capabilities" class="">Capabilities</a>
@@ -1057,7 +1099,7 @@ main.page { padding-top: 52px; }
 <section class="about">
 <div class="about-grid">
 <div class="about-left">
-<div class="section-mono-label"><span class="num">01</span> Company at a Glance</div>
+<div class="section-mono-label">Company at a Glance</div>
 <h2 class="section-heading">Built for India's<br>Most Difficult Ground</h2>
 <p class="about-manifesto">We specialise in <strong>Hilly and Mountainous terrain, riverbeds, seismic zones, underwater crossings</strong> and dense urban underground.</p>
 <div class="about-body">
@@ -1078,7 +1120,7 @@ main.page { padding-top: 52px; }
 <div class="process-inner">
 <div class="process-top">
 <div class="process-top-left">
-<div class="section-mono-label"><span class="num">02</span> Approach</div>
+<div class="section-mono-label">Approach</div>
 <div class="process-heading">GROUND DATA<br>TO<br>DECISIONS</div>
 </div>
 <div class="process-top-right">
@@ -1098,16 +1140,16 @@ main.page { padding-top: 52px; }
 <section class="services">
 <div class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">03</span> Platforms</div>
+<div class="section-mono-label">Platforms</div>
 <h2 class="section-heading">Ground<br>Intelligence<br>Platforms</h2>
 </div>
 <div class="services-header-right"><p>Built on our Geological Behaviour Prediction Platform, which predicts weak zones, faults, water ingress and collapse risk ahead of excavation.</p></div>
 </div>
 <div class="services-list four">
-<div class="service-item"><span class="service-num">01 / 04</span><h3>Strata Dashboard</h3><p>Tunnel-geology intelligence in one view: profile, risk bands, rock class and support by chainage.</p><a class="more" href="#products/strata">View →</a></div>
-<div class="service-item"><span class="service-num">02 / 04</span><h3>3D Tunnel BIM Modeller</h3><p>Open-standard IFC4x3 tunnel models generated directly from geology and support data.</p><a class="more" href="#products/bim">View →</a></div>
-<div class="service-item"><span class="service-num">03 / 04</span><h3>Deformation Simulator</h3><p>Convergence survey readings turned into a live picture of how the tunnel section is deforming.</p><a class="more" href="#products/deformation">View →</a></div>
-<div class="service-item"><span class="service-num">04 / 04</span><span class="tag-dev">In development</span><h3>Reservoir &amp; Resource Intelligence</h3><p>Basin probability maps and real-time drilling models.</p><a class="more" href="#products/reservoir">View →</a></div>
+<div class="service-item"><h3>Strata Dashboard</h3><p>Tunnel-geology intelligence in one view: profile, risk bands, rock class and support by chainage.</p><a class="more" href="#products/strata">View →</a></div>
+<div class="service-item"><h3>3D Tunnel BIM Modeller</h3><p>Open-standard IFC4x3 tunnel models generated directly from geology and support data.</p><a class="more" href="#products/bim">View →</a></div>
+<div class="service-item"><h3>Deformation Simulator</h3><p>Convergence survey readings turned into a live picture of how the tunnel section is deforming.</p><a class="more" href="#products/deformation">View →</a></div>
+<div class="service-item"><span class="tag-dev">In development</span><h3>Reservoir &amp; Resource Intelligence</h3><p>Basin probability maps and real-time drilling models.</p><a class="more" href="#products/reservoir">View →</a></div>
 </div>
 </section>
 
@@ -1121,7 +1163,7 @@ main.page { padding-top: 52px; }
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">01</span> About Geomatik AI</div>
+<div class="section-mono-label">About Geomatik AI</div>
 <h1 class="section-heading">Built for<br>India's Most<br>Difficult Ground</h1>
 </div>
 <div class="services-header-right"><p>Geomatik AI combines earth sciences, artificial intelligence and civil engineering to help infrastructure owners understand the ground before they build on it or tunnel through it.</p></div>
@@ -1130,7 +1172,7 @@ main.page { padding-top: 52px; }
 <section class="about">
 <div class="about-grid">
 <div class="about-left">
-<div class="section-mono-label"><span class="num">02</span> Who We Are</div>
+<div class="section-mono-label">Who We Are</div>
 <p class="about-manifesto">Our work combines geological and geotechnical expertise with <strong>machine learning, BIM and digital twins</strong>.</p>
 <div class="about-body">
 <p>We turn survey, geospatial, geophysical and sensor data into predictive models and 3D virtual infrastructure, from the DPR stage through construction.</p>
@@ -1151,13 +1193,13 @@ main.page { padding-top: 52px; }
 <section class="industries" id="team">
 <div class="industries-header">
 <div>
-<div class="section-mono-label"><span class="num">03</span> People</div>
+<div class="section-mono-label">People</div>
 <h2 class="section-heading">A Multidisciplinary<br>Team of 20+</h2>
 </div>
 <p style="max-width:420px;font-size:0.88rem;color:var(--ink-mid)">Geologists, engineers, architects and data scientists working as one integrated unit, led by Devansh Gupta, CEO &amp; Founder.</p>
 </div>
 <div class="services-list four">
-<div class="service-item"><span class="service-num">01 / 08</span><h3>Geology &amp; Earth Sciences</h3><p>Mapping, rock and soil characterisation</p></div><div class="service-item"><span class="service-num">02 / 08</span><h3>Civil Engineering</h3><p>Geotechnics, tunnelling, DPRs</p></div><div class="service-item"><span class="service-num">03 / 08</span><h3>Computer Science</h3><p>Platforms, data, dashboards</p></div><div class="service-item"><span class="service-num">04 / 08</span><h3>AI &amp; Machine Learning</h3><p>Ground and hazard models</p></div><div class="service-item"><span class="service-num">05 / 08</span><h3>Architecture</h3><p>BIM, 3D visualisation, design</p></div><div class="service-item"><span class="service-num">06 / 08</span><h3>Disaster Management</h3><p>Risk assessment, early warning</p></div><div class="service-item"><span class="service-num">07 / 08</span><h3>Policy &amp; Planning</h3><p>Policy, regulation, planning</p></div><div class="service-item"><span class="service-num">08 / 08</span><h3>Management</h3><p>Business development, programmes</p></div>
+<div class="service-item"><h3>Geology &amp; Earth Sciences</h3><p>Mapping, rock and soil characterisation</p></div><div class="service-item"><h3>Civil Engineering</h3><p>Geotechnics, tunnelling, DPRs</p></div><div class="service-item"><h3>Computer Science</h3><p>Platforms, data, dashboards</p></div><div class="service-item"><h3>AI &amp; Machine Learning</h3><p>Ground and hazard models</p></div><div class="service-item"><h3>Architecture</h3><p>BIM, 3D visualisation, design</p></div><div class="service-item"><h3>Disaster Management</h3><p>Risk assessment, early warning</p></div><div class="service-item"><h3>Policy &amp; Planning</h3><p>Policy, regulation, planning</p></div><div class="service-item"><h3>Management</h3><p>Business development, programmes</p></div>
 </div>
 </section>
 
@@ -1165,7 +1207,7 @@ main.page { padding-top: 52px; }
 <div class="process-inner">
 <div class="process-top">
 <div class="process-top-left">
-<div class="section-mono-label"><span class="num">04</span> Why Geomatik AI</div>
+<div class="section-mono-label">Why Geomatik AI</div>
 <div class="process-heading">GROUND<br>INTELLIGENCE,<br>END TO END</div>
 </div>
 <div class="process-top-right" style="display:block">
@@ -1184,7 +1226,7 @@ main.page { padding-top: 52px; }
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">01</span> Capabilities</div>
+<div class="section-mono-label">Capabilities</div>
 <h1 class="section-heading">Four Core<br>Competencies</h1>
 </div>
 <div class="services-header-right"><p>Geosciences, artificial intelligence, BIM and digital twinning, delivered by one integrated team, so ground knowledge flows straight into design and construction.</p></div>
@@ -1194,7 +1236,7 @@ main.page { padding-top: 52px; }
 <table class="expertise-table">
 <thead><tr><th style="width:24%">Competency</th><th style="width:36%">Description</th><th style="width:40%">Capabilities</th></tr></thead>
 <tbody>
-<tr><td class="domain">01 Geosciences &amp; Ground Engineering</td><td>Geological and geotechnical understanding of the ground, from borehole to basin.</td><td><span class="expertise-tag">Geological &amp; geotechnical analysis</span><span class="expertise-tag">Fault &amp; weak-zone detection</span><span class="expertise-tag">Ground behaviour for NATM &amp; TBM</span><span class="expertise-tag">Borehole, geophysical, satellite &amp; hyperspectral data</span></td></tr><tr><td class="domain">02 Artificial Intelligence &amp; ML</td><td>Machine-learning models that predict ground conditions and hazards before they are encountered.</td><td><span class="expertise-tag">Ground prediction ahead of the face</span><span class="expertise-tag">Hazard &amp; resource probability maps</span><span class="expertise-tag">Real-time model updating</span><span class="expertise-tag">Landslide, flood &amp; seismic models</span></td></tr><tr><td class="domain">03 Building Information Modelling</td><td>Geology integrated directly into design models for linear infrastructure.</td><td><span class="expertise-tag">BIM for highways, rail, metros, tunnels</span><span class="expertise-tag">Geology integrated with design</span><span class="expertise-tag">Alignment optimisation</span><span class="expertise-tag">Civil 3D</span><span class="expertise-tag">Revit</span><span class="expertise-tag">InfraWorks</span><span class="expertise-tag">Navisworks</span><span class="expertise-tag">ArcGIS</span></td></tr><tr><td class="domain">04 Digital Twinning</td><td>Living virtual models of tunnels and structures, from before excavation into operation.</td><td><span class="expertise-tag">Pre-excavation tunnel twins</span><span class="expertise-tag">TBM digital twins</span><span class="expertise-tag">Construction-stage twins</span><span class="expertise-tag">IoT-based structural health monitoring</span></td></tr>
+<tr><td class="domain">Geosciences &amp; Ground Engineering</td><td>Geological and geotechnical understanding of the ground, from borehole to basin.</td><td><span class="expertise-tag">Geological &amp; geotechnical analysis</span><span class="expertise-tag">Fault &amp; weak-zone detection</span><span class="expertise-tag">Ground behaviour for NATM &amp; TBM</span><span class="expertise-tag">Borehole, geophysical, satellite &amp; hyperspectral data</span></td></tr><tr><td class="domain">Artificial Intelligence &amp; ML</td><td>Machine-learning models that predict ground conditions and hazards before they are encountered.</td><td><span class="expertise-tag">Ground prediction ahead of the face</span><span class="expertise-tag">Hazard &amp; resource probability maps</span><span class="expertise-tag">Real-time model updating</span><span class="expertise-tag">Landslide, flood &amp; seismic models</span></td></tr><tr><td class="domain">Building Information Modelling</td><td>Geology integrated directly into design models for linear infrastructure.</td><td><span class="expertise-tag">BIM for highways, rail, metros, tunnels</span><span class="expertise-tag">Geology integrated with design</span><span class="expertise-tag">Alignment optimisation</span><span class="expertise-tag">Civil 3D</span><span class="expertise-tag">Revit</span><span class="expertise-tag">InfraWorks</span><span class="expertise-tag">Navisworks</span><span class="expertise-tag">ArcGIS</span></td></tr><tr><td class="domain">Digital Twinning</td><td>Living virtual models of tunnels and structures, from before excavation into operation.</td><td><span class="expertise-tag">Pre-excavation tunnel twins</span><span class="expertise-tag">TBM digital twins</span><span class="expertise-tag">Construction-stage twins</span><span class="expertise-tag">IoT-based structural health monitoring</span></td></tr>
 </tbody>
 </table>
 </section>
@@ -1202,13 +1244,13 @@ main.page { padding-top: 52px; }
 <section class="services">
 <div class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">02</span> Services</div>
+<div class="section-mono-label">Services</div>
 <h2 class="section-heading">What We<br>Deliver</h2>
 </div>
 <div class="services-header-right"><p>From the DPR stage through construction and operation, our services cover the full lifecycle of ground risk on infrastructure projects.</p></div>
 </div>
 <div class="services-list four">
-<div class="service-item"><span class="service-num">01 / 08</span><h3>DPR Support</h3><p>Surveys, geotechnics, BIM and twins</p></div><div class="service-item"><span class="service-num">02 / 08</span><h3>Tunnel Geology &amp; Risk</h3><p>Prediction, zoning, support classes</p></div><div class="service-item"><span class="service-num">03 / 08</span><h3>BIM &amp; 3D Modelling</h3><p>Integrated geological-civil BIM</p></div><div class="service-item"><span class="service-num">04 / 08</span><h3>Digital Twins</h3><p>Pre-excavation to operation</p></div><div class="service-item"><span class="service-num">05 / 08</span><h3>Disaster Early Warning</h3><p>Landslide, flood, seismic</p></div><div class="service-item"><span class="service-num">06 / 08</span><h3>Geospatial Analytics</h3><p>Remote sensing, GIS, terrain</p></div><div class="service-item"><span class="service-num">07 / 08</span><h3>Resource Exploration</h3><p>Reservoir and mineral mapping</p></div><div class="service-item"><span class="service-num">08 / 08</span><h3>Advisory &amp; Policy</h3><p>Roadmaps and indigenisation</p></div>
+<div class="service-item"><h3>DPR Support</h3><p>Surveys, geotechnics, BIM and twins</p></div><div class="service-item"><h3>Tunnel Geology &amp; Risk</h3><p>Prediction, zoning, support classes</p></div><div class="service-item"><h3>BIM &amp; 3D Modelling</h3><p>Integrated geological-civil BIM</p></div><div class="service-item"><h3>Digital Twins</h3><p>Pre-excavation to operation</p></div><div class="service-item"><h3>Disaster Early Warning</h3><p>Landslide, flood, seismic</p></div><div class="service-item"><h3>Geospatial Analytics</h3><p>Remote sensing, GIS, terrain</p></div><div class="service-item"><h3>Resource Exploration</h3><p>Reservoir and mineral mapping</p></div><div class="service-item"><h3>Advisory &amp; Policy</h3><p>Roadmaps and indigenisation</p></div>
 </div>
 </section>
 
@@ -1216,7 +1258,7 @@ main.page { padding-top: 52px; }
 <div class="process-inner">
 <div class="process-top">
 <div class="process-top-left">
-<div class="section-mono-label"><span class="num">03</span> Approach</div>
+<div class="section-mono-label">Approach</div>
 <div class="process-heading">GROUND DATA<br>TO<br>DECISIONS</div>
 </div>
 <div class="process-top-right"><p>Real-world data, AI processing, a digital twin, and decisions: the same four steps on every engagement.</p></div>
@@ -1232,14 +1274,14 @@ main.page { padding-top: 52px; }
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">01</span> Products</div>
+<div class="section-mono-label">Products</div>
 <h1 class="section-heading">Our<br>Platforms</h1>
 </div>
 <div class="services-header-right"><p>Four in-house platforms, built on our Geological Behaviour Prediction Platform, which predicts weak zones, faults, water ingress and collapse risk ahead of excavation.</p></div>
 </section>
 <section class="product-row" id="strata">
 <div class="about-left">
-<div class="section-mono-label"><span class="num">02</span> Platform</div>
+<div class="section-mono-label">Platform</div>
 <h2 class="section-heading">Strata<br>Dashboard</h2>
 <p class="product-lead">Tunnel-geology intelligence for railway and tunnelling projects, built on our Geological Behaviour Prediction Platform.</p>
 <ul class="plist"><li>Geological profile and risk bands by chainage</li><li>Predicted rock class and support recommendation</li><li>Hazard flags: faults, water, squeezing</li><li>Plan, profile and 3D block views</li><li>One view for owners, designers and contractors</li></ul>
@@ -1248,7 +1290,7 @@ main.page { padding-top: 52px; }
 </section>
 <section class="product-row" id="bim">
 <div class="about-left">
-<div class="section-mono-label"><span class="num">03</span> Platform</div>
+<div class="section-mono-label">Platform</div>
 <h2 class="section-heading">3D Tunnel<br>BIM Modeller</h2>
 <p class="product-lead">Generates open-standard IFC tunnel models directly from Strata geology and support data.</p>
 <ul class="plist"><li>IFC4x3 output for any BIM platform</li><li>Shotcrete lining, reinforcement mesh and rock bolts as separate layers</li><li>Every value traced to its source data</li><li>Interior, component and wireframe views</li><li>Bridges geology and construction design</li></ul>
@@ -1257,7 +1299,7 @@ main.page { padding-top: 52px; }
 </section>
 <section class="product-row" id="deformation">
 <div class="about-left">
-<div class="section-mono-label"><span class="num">04</span> Platform</div>
+<div class="section-mono-label">Platform</div>
 <h2 class="section-heading">Tunnel Face<br>Deformation<br>Simulator</h2>
 <p class="product-lead">Turns convergence survey readings into a live picture of how the tunnel section is deforming.</p>
 <ul class="plist"><li>Crown settlement and peak 2D displacement</li><li>Baseline vs deformed section with vectors</li><li>Adjustable visual exaggeration, metrics kept 1:1</li><li>Automatic safety-threshold status</li><li>Record-by-record history by chainage</li></ul>
@@ -1267,7 +1309,7 @@ main.page { padding-top: 52px; }
 <section class="services" id="reservoir">
 <div class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">05</span> In Development</div>
+<div class="section-mono-label">In Development</div>
 <h2 class="section-heading">Reservoir &amp; Resource<br>Intelligence</h2>
 </div>
 <div class="services-header-right"><p>Basin probability maps and real-time drilling models, extending our ground-prediction approach to reservoirs and mineral resources.</p></div>
@@ -1283,7 +1325,7 @@ main.page { padding-top: 52px; }
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">01</span> Experience</div>
+<div class="section-mono-label">Experience</div>
 <h1 class="section-heading">Projects &amp;<br>Engagements</h1>
 </div>
 <div class="services-header-right"><p>Landmark highways, tunnels and rail corridors across India, from Himalayan mountain passes to an underwater crossing of the Brahmaputra.</p></div>
@@ -1301,7 +1343,7 @@ main.page { padding-top: 52px; }
 <section class="services">
 <div class="services-header">
 <div class="services-header-left">
-<div class="section-mono-label"><span class="num">02</span> Project Work</div>
+<div class="section-mono-label">Project Work</div>
 <h2 class="section-heading">Geological, AI &amp;<br>Hazard Analysis</h2>
 </div>
 <div class="services-header-right"><p>Terrain, remote sensing and hazard mapping, combined with explainable AI models of the ground along each alignment.</p></div>
@@ -1317,7 +1359,7 @@ main.page { padding-top: 52px; }
 <section class="contact">
 <div class="contact-layout">
 <div class="contact-left">
-<div class="section-mono-label"><span class="num">01</span> Get in Touch</div>
+<div class="section-mono-label">Get in Touch</div>
 <h1 class="section-heading">Let's Talk<br>About Your<br>Project</h1>
 <div style="margin-top: 48px;">
 <div class="contact-detail-row"><span class="cd-label">Email</span><a class="cd-value" href="mailto:mail@geomatikai.com">mail@geomatikai.com</a></div>
