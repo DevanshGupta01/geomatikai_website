@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Geomatik AI — Understand the ground. Build safer infrastructure.</title>
+<title>Geomatik AI | Understand the ground. Build safer infrastructure.</title>
 <meta name="description" content="Geomatik AI combines earth sciences, artificial intelligence, BIM and digital twins to help infrastructure owners understand the ground before they build on it or tunnel through it.">
-<meta property="og:title" content="Geomatik AI — Understand the ground. Build safer infrastructure.">
+<meta property="og:title" content="Geomatik AI | Understand the ground. Build safer infrastructure.">
 <meta property="og:description" content="Geomatik AI combines earth sciences, artificial intelligence, BIM and digital twins to help infrastructure owners understand the ground before they build on it or tunnel through it.">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
 <style>
@@ -990,6 +990,27 @@ main.page { padding-top: 52px; }
 .pg { display: none; }
 .pg.show { display: block; }
 
+
+/* ─── PHONE TWEAKS (desktop untouched) ─── */
+@media (max-width: 600px) {
+  nav { height: auto; flex-wrap: wrap; }
+  .nav-logo-box { height: 46px; border-right: none; }
+  .nav-links-box { flex-basis: 100%; height: 40px; border-top: 1px solid #333; overflow: visible; }
+  nav .nav-links-box a, nav .nav-links-box a:not(.cta) { flex: 1 1 auto; justify-content: center; padding: 0 4px; font-size: 0.54rem; letter-spacing: 0.04em; }
+  nav .nav-links-box a:last-child { border-right: none; }
+  .nav-links-box a.cta { margin-left: 0; padding: 0 6px; }
+  .hero, main.page { padding-top: 87px; }
+  [id] { scroll-margin-top: 87px; }
+  .expertise-table, .expertise-table tbody, .expertise-table tr, .expertise-table td { display: block; width: 100% !important; }
+  .expertise-table thead { display: none; }
+  .expertise-table tr { padding: 24px 28px; }
+  .expertise-table td { padding: 4px 0; border-right: none; }
+  .expertise-table td.domain { white-space: normal; font-size: 1.4rem; }
+  .form-footer { flex-direction: column; align-items: stretch; gap: 16px; }
+  .btn-submit { width: 100%; }
+  .contact-detail-row { gap: 16px; }
+  .cd-value { text-align: right; }
+}
 </style>
 </head>
 <body>
@@ -1007,7 +1028,7 @@ main.page { padding-top: 52px; }
 <a href="#contact" class="cta">Contact →</a>
 </div>
 </nav>
-<div class="pg" id="pg-index" data-title="Geomatik AI — Understand the ground. Build safer infrastructure.">
+<div class="pg" id="pg-index" data-title="Geomatik AI | Understand the ground. Build safer infrastructure.">
 
 <section class="hero" id="home">
 <div class="hero-left">
@@ -1040,7 +1061,7 @@ main.page { padding-top: 52px; }
 <h2 class="section-heading">Built for India's<br>Most Difficult Ground</h2>
 <p class="about-manifesto">We specialise in <strong>Hilly and Mountainous terrain, riverbeds, seismic zones, underwater crossings</strong> and dense urban underground.</p>
 <div class="about-body">
-<p>Our work combines geological and geotechnical expertise with machine learning, BIM and digital twins. We turn survey, geospatial, geophysical and sensor data into predictive models and 3D virtual infrastructure — from the DPR stage through construction.</p>
+<p>Our work combines geological and geotechnical expertise with machine learning, BIM and digital twins. We turn survey, geospatial, geophysical and sensor data into predictive models and 3D virtual infrastructure, from the DPR stage through construction.</p>
 </div>
 <div style="margin-top:32px"><a href="#about" class="btn-sharp">About Geomatik AI →</a></div>
 </div>
@@ -1061,7 +1082,7 @@ main.page { padding-top: 52px; }
 <div class="process-heading">GROUND DATA<br>TO<br>DECISIONS</div>
 </div>
 <div class="process-top-right">
-<p>Every engagement moves from real-world ground data, through AI processing and a digital twin, to decisions engineers can act on — for design, construction planning and risk management.</p>
+<p>Every engagement moves from real-world ground data, through AI processing and a digital twin, to decisions engineers can act on: design, construction planning and risk management.</p>
 </div>
 </div>
 <div class="process-steps-row">
@@ -1096,7 +1117,7 @@ main.page { padding-top: 52px; }
 </div>
 
 </div>
-<div class="pg" id="pg-about" data-title="About — Geomatik AI">
+<div class="pg" id="pg-about" data-title="About | Geomatik AI">
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
@@ -1112,7 +1133,7 @@ main.page { padding-top: 52px; }
 <div class="section-mono-label"><span class="num">02</span> Who We Are</div>
 <p class="about-manifesto">Our work combines geological and geotechnical expertise with <strong>machine learning, BIM and digital twins</strong>.</p>
 <div class="about-body">
-<p>We turn survey, geospatial, geophysical and sensor data into predictive models and 3D virtual infrastructure — from the DPR stage through construction.</p>
+<p>We turn survey, geospatial, geophysical and sensor data into predictive models and 3D virtual infrastructure, from the DPR stage through construction.</p>
 <p>We specialise in Himalayan corridors, riverbeds, seismic zones, underwater crossings and dense urban underground.</p>
 </div>
 <div style="margin-top:36px">
@@ -1159,14 +1180,14 @@ main.page { padding-top: 52px; }
 </section>
 </main>
 </div>
-<div class="pg" id="pg-capabilities" data-title="Capabilities — Geomatik AI">
+<div class="pg" id="pg-capabilities" data-title="Capabilities | Geomatik AI">
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
 <div class="section-mono-label"><span class="num">01</span> Capabilities</div>
 <h1 class="section-heading">Four Core<br>Competencies</h1>
 </div>
-<div class="services-header-right"><p>Geosciences, artificial intelligence, BIM and digital twinning — delivered by one integrated team, so ground knowledge flows straight into design and construction.</p></div>
+<div class="services-header-right"><p>Geosciences, artificial intelligence, BIM and digital twinning, delivered by one integrated team, so ground knowledge flows straight into design and construction.</p></div>
 </section>
 
 <section class="expertise">
@@ -1198,7 +1219,7 @@ main.page { padding-top: 52px; }
 <div class="section-mono-label"><span class="num">03</span> Approach</div>
 <div class="process-heading">GROUND DATA<br>TO<br>DECISIONS</div>
 </div>
-<div class="process-top-right"><p>Real-world data, AI processing, a digital twin, and decisions — the same four steps on every engagement.</p></div>
+<div class="process-top-right"><p>Real-world data, AI processing, a digital twin, and decisions: the same four steps on every engagement.</p></div>
 </div>
 <div class="process-steps-row">
 <div class="process-step"><span class="process-step-num">01</span><h4>Real-world data</h4><p>Geospatial, survey, borehole, geophysical and sensor data.</p></div><div class="process-step"><span class="process-step-num">02</span><h4>AI processing</h4><p>ML models combined with earth-science analysis.</p></div><div class="process-step"><span class="process-step-num">03</span><h4>Digital twin</h4><p>BIM and 3D virtual infrastructure model.</p></div><div class="process-step"><span class="process-step-num">04</span><h4>Decisions</h4><p>Design, construction planning and risk management.</p></div>
@@ -1207,14 +1228,14 @@ main.page { padding-top: 52px; }
 </section>
 </main>
 </div>
-<div class="pg" id="pg-products" data-title="Products — Geomatik AI">
+<div class="pg" id="pg-products" data-title="Products | Geomatik AI">
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
 <div class="section-mono-label"><span class="num">01</span> Products</div>
 <h1 class="section-heading">Our<br>Platforms</h1>
 </div>
-<div class="services-header-right"><p>Four in-house platforms, built on our Geological Behaviour Prediction Platform — which predicts weak zones, faults, water ingress and collapse risk ahead of excavation.</p></div>
+<div class="services-header-right"><p>Four in-house platforms, built on our Geological Behaviour Prediction Platform, which predicts weak zones, faults, water ingress and collapse risk ahead of excavation.</p></div>
 </section>
 <section class="product-row" id="strata">
 <div class="about-left">
@@ -1249,7 +1270,7 @@ main.page { padding-top: 52px; }
 <div class="section-mono-label"><span class="num">05</span> In Development</div>
 <h2 class="section-heading">Reservoir &amp; Resource<br>Intelligence</h2>
 </div>
-<div class="services-header-right"><p>Basin probability maps and real-time drilling models — extending our ground-prediction approach to reservoirs and mineral resources.</p></div>
+<div class="services-header-right"><p>Basin probability maps and real-time drilling models, extending our ground-prediction approach to reservoirs and mineral resources.</p></div>
 </div>
 </section>
 <div class="cta-band">
@@ -1258,14 +1279,14 @@ main.page { padding-top: 52px; }
 </div>
 </main>
 </div>
-<div class="pg" id="pg-projects" data-title="Projects — Geomatik AI">
+<div class="pg" id="pg-projects" data-title="Projects | Geomatik AI">
 <main class="page">
 <section class="services-header">
 <div class="services-header-left">
 <div class="section-mono-label"><span class="num">01</span> Experience</div>
 <h1 class="section-heading">Projects &amp;<br>Engagements</h1>
 </div>
-<div class="services-header-right"><p>Landmark highways, tunnels and rail corridors across India — from Himalayan mountain passes to an underwater crossing of the Brahmaputra.</p></div>
+<div class="services-header-right"><p>Landmark highways, tunnels and rail corridors across India, from Himalayan mountain passes to an underwater crossing of the Brahmaputra.</p></div>
 </section>
 
 <section class="expertise">
@@ -1291,7 +1312,7 @@ main.page { padding-top: 52px; }
 </section>
 </main>
 </div>
-<div class="pg" id="pg-contact" data-title="Contact — Geomatik AI">
+<div class="pg" id="pg-contact" data-title="Contact | Geomatik AI">
 <main class="page">
 <section class="contact">
 <div class="contact-layout">
@@ -1331,7 +1352,7 @@ document.getElementById('contactForm').addEventListener('submit', e => {
   const f = e.target.elements;
   const name = (f.fname.value + ' ' + f.lname.value).trim();
   const body = `Name: ${name}\nEmail: ${f.email.value}\nOrganisation: ${f.org.value}\nArea of interest: ${f.service.value}\n\n${f.msg.value}`;
-  location.href = 'mailto:mail@geomatikai.com?subject=' + encodeURIComponent('Project enquiry — ' + name) + '&body=' + encodeURIComponent(body);
+  location.href = 'mailto:mail@geomatikai.com?subject=' + encodeURIComponent('Project enquiry - ' + name) + '&body=' + encodeURIComponent(body);
 });
 </script>
 </div>
